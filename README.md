@@ -1,6 +1,6 @@
-# 🤖 Hotel & Restaurant Management Chatbots
+# 🤖 Hotel Management Chatbots
 
-A powerful dual-bot system featuring a Hotel Booking Assistant and Restaurant Order Manager trainned with organic Dataset. Built with Python and MySQL for seamless automation of hospitality services.
+A powerful dual-bot system featuring a Hotel Booking Assistant and Food Order Manager trainned with organic Dataset. Built with Python and MySQL for seamless automation of hospitality services.
 
 ## 🌟 Features
 
@@ -10,7 +10,7 @@ A powerful dual-bot system featuring a Hotel Booking Assistant and Restaurant Or
 - 💾 Store booking information in MySQL database
 - 🔄 Update room status automatically
 
-### 🍽️ Restaurant Order Bot
+### 🍽️ Food Order Bot
 - 🛒 Take new food orders
 - 📋 Manage menu items
 - 💳 Process order details
